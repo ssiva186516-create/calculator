@@ -6,8 +6,7 @@ let expr = "";
 let evaluated = false;
 
 function prettify(str) {
-  return str.replace(/\*/g, "×").replace(/\//g, "÷").replace(/-/g, "−");
-}
+  return str.replace(/\*/g, "×").replace(/\//g, "÷").replace(/-/g, "−");}}
 
 function syncScreen() {
   screenEl.value = expr === "" ? "0" : prettify(expr);
