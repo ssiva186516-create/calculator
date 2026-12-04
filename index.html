@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MintGlass Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-wrap">
+    <section class="calc-body" aria-label="JavaScript Calculator">
+      <div class="calc-top">
+        <h1>MintCalc</h1>
+        <span class="pill">Ex.06 &bull; Arithmetic</span>
+      </div>
+
+      <div class="screen">
+        <div id="prev-expr" class="prev-expr"></div>
+        <input id="calc-screen" class="main-output" type="text" value="0" readonly aria-label="Calculator Result">
+      </div>
+
+      <div class="btn-grid">
+        <button class="btn btn-danger" data-cmd="clear">C</button>
+        <button class="btn btn-soft" data-cmd="back">&larr;</button>
+        <button class="btn btn-soft" data-val="%">%</button>
+        <button class="btn btn-teal" data-val="/">&divide;</button>
+
+        <button class="btn" data-val="7">7</button>
+        <button class="btn" data-val="8">8</button>
+        <button class="btn" data-val="9">9</button>
+        <button class="btn btn-teal" data-val="*">&times;</button>
+
+        <button class="btn" data-val="4">4</button>
+        <button class="btn" data-val="5">5</button>
+        <button class="btn" data-val="6">6</button>
+        <button class="btn btn-teal" data-val="-">&minus;</button>
+
+        <button class="btn" data-val="1">1</button>
+        <button class="btn" data-val="2">2</button>
+        <button class="btn" data-val="3">3</button>
+        <button class="btn btn-teal" data-val="+">+</button>
+
+        <button class="btn btn-wide" data-val="0">0</button>
+        <button class="btn" data-val=".">.</button>
+        <button class="btn btn-equals" data-cmd="equals">=</button>
+      </div>
+
+      <div class="tape-strip" id="tape-strip">
+        <span class="tape-label">Last:</span>
+        <span id="last-calc" class="tape-val">Ready</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
