@@ -6,7 +6,6 @@
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
 
 ## ALGORITHM
-
 1. Create an HTML page to design the calculator interface.
 2. Create a display field to show the numbers and calculation results.
 3. Create buttons for digits from 0 to 9 and arithmetic operators.
